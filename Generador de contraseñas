@@ -1,0 +1,9 @@
+# Programa 3: Generador de contraseñas
+import random
+import string
+
+longitud = int(input("¿De cuántos caracteres quieres la contraseña?: "))
+caracteres = string.ascii_letters + string.digits + string.punctuation
+contrasena = "".join(random.choice(caracteres) for _ in range(longitud))
+
+print(f"Tu contraseña segura es: {contrasena}")
